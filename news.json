@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "vic": [
+  {
+   "title": "A tiny animal is seen again",
+   "story": "The fat-tailed dunnart is a very small native animal. One has been seen in the grasslands west of Melbourne for the first time in 15 years. Rare plants are growing back there too.",
+   "url": "https://www.timeout.com/melbourne/news/melbournes-western-grasslands-are-seeing-the-return-of-rare-and-threatened-plant-and-animal-species-122226"
+  },
+  {
+   "title": "Free art fun all over Victoria",
+   "story": "A big Melbourne gallery is sharing free art activities these summer holidays. They are in more than 175 places, like libraries and small galleries. You can turn a paper plate into a fish or a turtle. Ask Mum if the family is going.",
+   "url": "https://www.ngv.vic.gov.au/kids-on-tour/"
+  },
+  {
+   "title": "Two Bendigo footballers join big teams",
+   "story": "Georgia Garlick and Lacey Nhill played football for the Bendigo Pioneers. Now they have been picked for the top women's league. Georgia is going to Essendon and Lacey is going to Collingwood.",
+   "url": "https://www.abc.net.au/news/2026-12-15/central-victoria-local-news-briefing/107487582"
+  },
   {
    "title": "The baby giraffe has a name",
    "story": "Melbourne Zoo's new giraffe is called Katavi. People who belong to the zoo voted for the name. He is only a few weeks old.",
    "url": "https://www.zoo.org.au/member-zone/zoo-news/"
   },
   {
-   "title": "Fireworks for New Year's Eve",
-   "story": "Melbourne has early fireworks for families on Thursday 31 December at 9:30 pm. You can watch for free at Docklands, Kings Domain or Flagstaff Gardens. Ask Mum if the family is going.",
-   "url": "https://nye.melbourne.vic.gov.au/celebration-zone/docklands/"
-  },
-  {
-   "title": "Tortoises that eat pink flowers",
-   "story": "Four rare tortoises have moved in to Melbourne Zoo. They like to munch on bright pink hibiscus flowers. Their new home has an inside part and an outside part.",
-   "url": "https://www.zoo.org.au/member-zone/zoo-news/"
-  },
-  {
    "title": "A Lego show breaks a record",
    "story": "A science centre in Bendigo had a big Lego show this year. More than 54,000 people went to see it. That is a new record for them.",
    "url": "https://www.abc.net.au/news/2026-12-03/central-victoria-local-news-briefing/107454850"
-  },
-  {
-   "title": "Three baby elephants on the way",
-   "story": "Three elephants at the zoo in Werribee are going to be mums next year. A university has already worked out if the babies are boys or girls.",
-   "url": "https://www.zoo.org.au/member-zone/zoo-news/"
   }
  ],
  "aus": [
   {
-   "title": "A cockatoo chick gets a leg band",
-   "story": "Near Perth, a baby black cockatoo now wears a tiny band on its leg. The band is part of a plan to look after three rare kinds of cockatoo.",
+   "title": "Young quolls found in Queensland",
+   "story": "Young northern quolls have been found at a wildlife sanctuary in north Queensland. Quolls are rare native animals. It is lovely to know there are young ones about.",
    "url": "https://www.australianwildlife.org/news-and-resources/news"
   },
   {
-   "title": "Lots more bilbies",
-   "story": "There are now more than 5,000 bilbies in the safe places run by one wildlife group. In 2021 there were less than a quarter of that number.",
-   "url": "https://www.australianwildlife.org/news-and-resources/news/2026-a-year-of-discovery-recovery-and-35-years-of-conservation"
+   "title": "Native plants that bloom at Christmas",
+   "story": "Australia has its own Christmas plants. Some have bright red flowers. Some even help scientists check how healthy the bush is.",
+   "url": "https://www.australianwildlife.org/news-and-resources/news"
   }
  ]
 }
