@@ -1,1 +1,1 @@
-{"name": "My Day", "short_name": "My Day", "start_url": "./", "display": "standalone", "background_color": "#4a1f96", "theme_color": "#4a1f96", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "My Day", "short_name": "My Day", "start_url": "./", "display": "standalone", "background_color": "#e6e4ea", "theme_color": "#e6e4ea", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
